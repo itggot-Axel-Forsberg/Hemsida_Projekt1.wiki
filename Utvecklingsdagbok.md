@@ -1,4 +1,13 @@
 # Utvecklingsdagbok Projekt 1
+## 2018-02-09
+
+### Vad har jag gjort idag? 
+* Jag  har finjusterat min header och har fixat en sökruta och en sökknapp under den.
+### Vad har du lärt dig/vad var svårt? 
+* Det var svårt att göra så att headern och login knappen kom pa samma rad.
+* Jag lärde mig göra en textinmatning och hur man ändrade storleken på den.
+### Vad ska du göra nästa gång?
+Fortsätta arbeta med raden under headern, fixa klart sökknappen och läggat till en hamburgarmeny.
 
 ## 2018-02-02
 ### Vad har jag gjort idag?
