@@ -2,7 +2,7 @@
 ## 2018-03-16
 
 ### Vad har du gjort idag?
-
+Jag gjorde klart min header och fixade så att min hamburgarmeny fungerade. Dessutom fixade jag stasis i html så jag bara behöver en sida som beskriver layouten som ska vara olikadan på alla sidor.
 ### Vad har du lärt dig / vad var svårt?
 
 ### Vad ska du göra nästa gång?
